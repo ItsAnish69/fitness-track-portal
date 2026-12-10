@@ -1,0 +1,6 @@
+{
+  "name": "Planet Fitness",
+  "description": "A high-performance modern landing page for Planet Fitness featuring premium styling, count-up stats, interactive team profiles, client gallery, membership tables, and testimonials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
